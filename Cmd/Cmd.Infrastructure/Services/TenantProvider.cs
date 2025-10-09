@@ -17,7 +17,8 @@ public class TenantProvider:ITenantProvider
     public Guid GetTenantIdOrThrow()
     {
         var t = GetTenant();
-        if (t == null) throw new InvalidOperationException("Tenant not resolved for current request.");
+        if (t is null)
+            throw new InvalidOperationException("Tenant not resolved for current request.");
         return t.Id;
     }
 }

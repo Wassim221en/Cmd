@@ -1,3 +1,4 @@
+using System.Reflection.Metadata;
 using Cmd.Application.Dashbaord;
 using Cmd.Application.Shared.Interfaces;
 using Cmd.Infrastructure;
@@ -12,7 +13,8 @@ builder.Services.AddDbContext<CmdDbContext>(d =>
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddInfrastructure();
-builder.Services.AddDoRequestHandlers(typeof(AssemblyReference).Assembly);
+builder.Services.AddDoRequestHandlers(typeof(Cmd.Application.TenantDashbaord.AssemblyReference).Assembly,
+    typeof(Cmd.Application.Dashboard.AssemblyReference).Assembly);
 var app = builder.Build();
 app.MapControllers();
 if (app.Environment.IsDevelopment())

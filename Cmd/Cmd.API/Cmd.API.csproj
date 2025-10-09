@@ -19,6 +19,7 @@
     </ItemGroup>
 
     <ItemGroup>
+      <ProjectReference Include="..\Cmd.Application.Dashboard\Cmd.Application.Dashboard.csproj" />
       <ProjectReference Include="..\Cmd.Application.Shared\Cmd.Application.Shared.csproj" />
       <ProjectReference Include="..\Cmd.Application.TenantDashboard\Cmd.Application.TenantDashboard.csproj" />
       <ProjectReference Include="..\Cmd.Infrastructure\Cmd.Infrastructure.csproj" />

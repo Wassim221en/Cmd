@@ -11,7 +11,8 @@ namespace Cmd.Infrastructure.Services
         private readonly IRepository _repository;
         private static readonly ConcurrentDictionary<string, Tenant> _cache = new();
 
-        public TenantService(IRepository repository) => _repository = repository;
+        public TenantService(IRepository repository) 
+            => _repository = repository;
 
         public async Task<Tenant?> GetByKeyAsync(string tenantKey)
         {
@@ -20,7 +21,8 @@ namespace Cmd.Infrastructure.Services
             if (_cache.TryGetValue(tenantKey, out var cached)) return cached;
 
             var tenant = await _repository.TrackingQuery<Tenant>().FirstOrDefaultAsync(t => t.TenantKey == tenantKey);
-            if (tenant is not null) _cache.TryAdd(tenantKey, tenant);
+            if (tenant is not null) 
+                _cache.TryAdd(tenantKey, tenant);
             return tenant;
         }
     }
