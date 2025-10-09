@@ -7,7 +7,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="Doraemon" Version="1.0.12-preview" />
+      <PackageReference Include="Doraemon" Version="1.0.15-preview" />
       <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="8.0.19" />
       <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.19">
         <PrivateAssets>all</PrivateAssets>

@@ -6,4 +6,21 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+      <Folder Include="Tenant\Commands\Add\" />
+      <Folder Include="Tenant\Commands\Delete\" />
+      <Folder Include="Tenant\Commands\Modify\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Reference Include="Doraemon">
+        <HintPath>..\..\..\..\..\.nuget\packages\doraemon\1.0.15-preview\lib\net8.0\Doraemon.dll</HintPath>
+      </Reference>
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Cmd.Application.Shared\Cmd.Application.Shared.csproj" />
+      <ProjectReference Include="..\Cmd.Domain\Cmd.Domain.csproj" />
+    </ItemGroup>
+
 </Project>

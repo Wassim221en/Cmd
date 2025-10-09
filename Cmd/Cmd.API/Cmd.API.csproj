@@ -7,7 +7,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Doraemon" Version="1.0.12-preview" />
+        <PackageReference Include="Doraemon" Version="1.0.15-preview" />
         <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="8.0.19" />
         <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.17"/>
         <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.19">
@@ -20,6 +20,8 @@
 
     <ItemGroup>
       <ProjectReference Include="..\Cmd.Application.Shared\Cmd.Application.Shared.csproj" />
+      <ProjectReference Include="..\Cmd.Application.TenantDashboard\Cmd.Application.TenantDashboard.csproj" />
+      <ProjectReference Include="..\Cmd.Infrastructure\Cmd.Infrastructure.csproj" />
       <ProjectReference Include="..\Cmd.Persestence\Cmd.Persestence.csproj" />
     </ItemGroup>
 

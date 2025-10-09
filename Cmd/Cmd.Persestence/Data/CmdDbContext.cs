@@ -10,5 +10,7 @@ public class CmdDbContext:IdentityDbContext<User,Role,Guid>
 {
     public CmdDbContext(DbContextOptions<CmdDbContext> options) : base(options)
     {
+        
     }
+    public DbSet<Employee> Employees { get; set; }
 }

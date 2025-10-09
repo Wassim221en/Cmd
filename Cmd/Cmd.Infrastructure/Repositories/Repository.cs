@@ -1,5 +1,6 @@
 using Cmd.Application.Shared.Interfaces;
 using Cmd.Domain.Entities;
+using Cmd.Persestence.Data;
 using Doraemon.Infrastructure.Persistence.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.ChangeTracking;
@@ -9,7 +10,7 @@ namespace Cmd.Infrastructure.Repositories;
 public class Repository:DoRepository,IRepository
 {
     private readonly ITenantProvider _tenantProvider;
-    public Repository(DbContext context, ITenantProvider tenantProvider) : base(context)
+    public Repository(CmdDbContext context, ITenantProvider tenantProvider) : base(context)
     {
         _tenantProvider = tenantProvider;
     }
