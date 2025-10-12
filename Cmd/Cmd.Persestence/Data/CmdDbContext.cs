@@ -3,6 +3,7 @@ using System.Reflection;
 using Cmd.Application.Shared.Interfaces;
 using Cmd.Domain.Entities;
 using Cmd.Domain.Entities.Security;
+using Doraemon.Domain.Primitives.Entity.Identity;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
@@ -56,7 +57,6 @@ public class CmdDbContext:IdentityDbContext<User,Role,Guid>
             hasQueryFilter!.Invoke(entityGeneric, new object[] { lambda });
         }
     }
-
-    public DbSet<Employee> Employees { get; set; }
+    public DbSet<RefreshToken>RefreshTokens { get; set; }
     public DbSet<Tenant>Tenants { get; set; }
 }
