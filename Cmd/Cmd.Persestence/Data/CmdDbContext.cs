@@ -18,10 +18,10 @@ public class CmdDbContext:IdentityDbContext<User,Role,Guid>
     {
         _tenantProvider = tenantProvider;
     }
+
     public Guid CurrentTenantId => _tenantProvider?.GetTenant()?.Id ?? Guid.Empty;
     private void ApplyTenantEntityConfiguration(ModelBuilder modelBuilder)
     {
-        
         var entityTypes = modelBuilder.Model.GetEntityTypes()
             .Where(t => typeof(TenantEntity).IsAssignableFrom(t.ClrType));
 
@@ -55,8 +55,9 @@ public class CmdDbContext:IdentityDbContext<User,Role,Guid>
 
             var hasQueryFilter = entityGeneric!.GetType().GetMethod("HasQueryFilter");
             hasQueryFilter!.Invoke(entityGeneric, new object[] { lambda });
-        }
+        }   
     }
+    public DbSet<Employee> Employees { get; set; }
     public DbSet<RefreshToken>RefreshTokens { get; set; }
     public DbSet<Tenant>Tenants { get; set; }
 }

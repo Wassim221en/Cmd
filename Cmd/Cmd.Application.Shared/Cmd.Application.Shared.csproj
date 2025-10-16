@@ -10,4 +10,8 @@
       <ProjectReference Include="..\Cmd.Domain\Cmd.Domain.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+      <PackageReference Include="Doraemon" Version="1.0.39-preview" />
+    </ItemGroup>
+
 </Project>

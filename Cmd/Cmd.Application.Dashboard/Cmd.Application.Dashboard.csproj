@@ -7,7 +7,6 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <Folder Include="Tenant\Commands\Add\" />
       <Folder Include="Tenant\Commands\Delete\" />
       <Folder Include="Tenant\Commands\Modify\" />
     </ItemGroup>
@@ -21,6 +20,10 @@
     <ItemGroup>
       <ProjectReference Include="..\Cmd.Application.Shared\Cmd.Application.Shared.csproj" />
       <ProjectReference Include="..\Cmd.Domain\Cmd.Domain.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Doraemon" Version="1.0.39-preview" />
     </ItemGroup>
 
 </Project>
